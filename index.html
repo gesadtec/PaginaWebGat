@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAT - Gestión Administrativa Tecnológica</title>
+    <!-- Google Fonts para una tipografía moderna -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Vinculación del CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Iconos de FontAwesome opcionales (puedes cambiarlos por imágenes o SVG) -->
+    <script src="https://kit.fontawesome.com/ca14b9a58b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <!-- Menú de Navegación -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span>GAT</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#modulos">Módulos</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#video-modal" class="btn-nav" id="open-demo">Ver Demo</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sección Héroe (Inicio) -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="badge">Innovación Operativa</span>
+                <h1>Gestión Administrativa Tecnológica</h1>
+                <p>La plataforma inteligente diseñada para la centralización de datos, control exhaustivo de afiliados y la automatización precisa de procesos de facturación complejos.</p>
+                <div class="hero-buttons">
+                    <a href="#modulos" class="btn btn-primary">Explorar Módulos</a>
+                    <a href="#beneficios" class="btn btn-secondary">Conocer Más</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Representación del Dashboard / Vista previa -->
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        <span class="mockup-title">gat_panel_control.py</span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="mockup-sidebar"></div>
+                        <div class="mockup-content">
+                            <div class="mockup-card long"></div>
+                            <div class="mockup-grid">
+                                <div class="mockup-card"></div>
+                                <div class="mockup-card"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Módulos (Características) -->
+    <section id="modulos" class="modules">
+        <div class="section-header">
+            <h2>Módulos del Sistema</h2>
+            <p>Estructura profesional y modular adaptada a las necesidades de administración moderna.</p>
+        </div>
+        <div class="modules-grid">
+            <!-- Card 1 -->
+            <div class="module-card">
+                <div class="card-icon"><i class="fas fa-users"></i></div>
+                <h3>Control de Afiliados</h3>
+                <p>Gestión centralizada de padrones, estados de cobertura y búsquedas dinámicas con filtros avanzados en tiempo real.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="module-card">
+                <div class="card-icon"><i class="fas fa-calculator"></i></div>
+                <h3>Facturación Inteligente</h3>
+                <p>Cálculo automatizado de liquidaciones complejas, incluyendo conceptos específicos como escolaridad y transporte sin errores manuales.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="module-card">
+                <div class="card-icon"><i class="fas fa-database"></i></div>
+                <h3>Conectividad Robusta</h3>
+                <p>Persistencia e integridad de datos optimizada para consultas fluidas y almacenamiento seguro de la información.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="module-card">
+                <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Seguridad e Integración</h3>
+                <p>Arquitectura limpia basada en componentes independientes que garantizan la escalabilidad y seguridad del sistema.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Beneficios -->
+    <section id="beneficios" class="benefits">
+        <div class="benefits-container">
+            <div class="benefits-text">
+                <h2>¿Por qué elegir GAT?</h2>
+                <p>Combinamos la rigurosidad administrativa con herramientas tecnológicas de última generación para transformar la gestión operativa.</p>
+                <ul class="benefits-list">
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Eficiencia Optimizada:</strong> Reduce los tiempos de procesamiento de tareas repetitivas mediante automatización.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Precisión Absoluta:</strong> Algoritmos de cálculo diseñados bajo estrictas reglas de negocio para evitar desvíos económicos.
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <strong>Interfaz Profesional:</strong> Entorno limpio, ágil y scannable que mejora significativamente la experiencia del usuario.
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer class="footer">
+        <p>&copy; 2026 GAT - Gestión Administrativa Tecnológica. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Vinculación del JavaScript -->
+    <script src="app.js"></script>
+
+<!-- 2. Agregá esto al FINAL de todo (justo antes de <script src="app.js"></script>) -->
+<div id="video-modal" class="modal">
+    <div class="modal-content">
+        <!-- Botón para cerrar -->
+        <button class="close-modal">&times;</button>
+        
+        <!-- Reproductor de video local -->
+        <div class="video-container">
+            <!-- REEMPLAZA "TU_VIDEO.mp4" por el nombre exacto de tu archivo de video -->
+            <video id="demo-video" controls controlsList="nodownload">
+                <!--source src="demo.mp4" type="video/mp4"-->
+                <iframe src="https://drive.google.com/file/d/1X9n8s5a6b7c8d9e0f1g2h3i4j5k6l7/preview" width="100%" height="450" allow="autoplay" allowfullscreen></iframe>
+                Tu navegador no soporta la reproducción de video.
+            </video>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+<!--https://drive.google.com/file/d/
+1X9n8s5a6b7c8d9e0f1g2h3i4j5k6l7/view?usp=sharing-->
+
