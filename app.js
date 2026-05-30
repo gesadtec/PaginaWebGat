@@ -72,3 +72,38 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+let currentSlideIndex = 0;
+const slides = document.querySelectorAll('.carousel-slide');
+const indicators = document.querySelectorAll('.indicator');
+const carouselTitle = document.getElementById('carousel-title');
+
+function showSlide(index) {
+    if (index >= slides.length) currentSlideIndex = 0;
+    if (index < 0) currentSlideIndex = slides.length - 1;
+
+    // Ocultar todas las imágenes y desactivar puntos
+    slides.forEach(slide => slide.classList.remove('active'));
+    indicators.forEach(ind => ind.classList.remove('active'));
+
+    // Mostrar la activa
+    slides[currentSlideIndex].classList.add('active');
+    indicators[currentSlideIndex].classList.add('active');
+
+    // Cambiar dinámicamente el título de la ventana flotante
+    const currentTitle = slides[currentSlideIndex].getAttribute('data-title');
+    carouselTitle.textContent = currentTitle;
+}
+
+function moveSlide(step) {
+    currentSlideIndex += step;
+    showSlide(currentSlideIndex);
+}
+
+function currentSlide(index) {
+    currentSlideIndex = index;
+    showSlide(currentSlideIndex);
+}
+
+// Inicializar el título con la primera diapositiva
+showSlide(currentSlideIndex);

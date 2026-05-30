@@ -46,25 +46,55 @@
                     <a href="#beneficios" class="btn btn-secondary">Conocer Más</a>
                 </div>
             </div>
-            <div class="hero-visual">
-                <!-- Representación del Dashboard / Vista previa -->
-                <div class="dashboard-mockup">
-                    <div class="mockup-header">
-                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-                        <span class="mockup-title">gat_panel_control.py</span>
-                    </div>
-                    <div class="mockup-body">
-                        <div class="mockup-sidebar"></div>
-                        <div class="mockup-content">
-                            <div class="mockup-card long"></div>
-                            <div class="mockup-grid">
-                                <div class="mockup-card"></div>
-                                <div class="mockup-card"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="window-mockup">
+    <div class="window-header">
+        <div class="window-buttons">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+        </div>
+        <div class="window-title" id="carousel-title">LegajoAfiliado.png</div>
+    </div>
+    
+    <div class="window-body">
+        <div class="carousel-container">
+            <div class="carousel-slide active" data-title="Legajo Afiliado - Formulario Principal">
+                <img src="LegajoAfiliado.jpg" alt="Legajo Afiliado">
             </div>
+            <div class="carousel-slide" data-title="Legajo Afiliado - Vista Extendida">
+                <img src="LegajoAfiliado-1.jpg" alt="Legajo Afiliado Detalle">
+            </div>
+            <div class="carousel-slide" data-title="Liquidación y Facturación O.S.">
+                <img src="LiqFacturacion.jpg" alt="Liquidación Facturación">
+            </div>
+            <div class="carousel-slide" data-title="Cuentas Corrientes y Contabilidad">
+                <img src="CuentaCont.jpg" alt="Cuentas Corrientes">
+            </div>
+            <div class="carousel-slide" data-title="Presupuesto Escolaridad">
+                <img src="PresupEsc.jpg" alt="Presupuesto Escolaridad">
+            </div>
+            <div class="carousel-slide" data-title="Presupuesto Transporte">
+                <img src="PresupTransp.jpg" alt="Presupuesto Transporte">
+            </div>
+            <div class="carousel-slide" data-title="Estadísticas Automáticas">
+                <img src="EstadistiscasAut.jpg" alt="Estadísticas Automáticas">
+            </div>
+
+            <button class="carousel-control prev" onclick="moveSlide(-1)">&#10094;</button>
+            <button class="carousel-control next" onclick="moveSlide(1)">&#10095;</button>
+        </div>
+        
+        <div class="carousel-indicators">
+            <span class="indicator active" onclick="currentSlide(0)"></span>
+            <span class="indicator" onclick="currentSlide(1)"></span>
+            <span class="indicator" onclick="currentSlide(2)"></span>
+            <span class="indicator" onclick="currentSlide(3)"></span>
+            <span class="indicator" onclick="currentSlide(4)"></span>
+            <span class="indicator" onclick="currentSlide(5)"></span>
+            <span class="indicator" onclick="currentSlide(6)"></span>
+        </div>
+    </div>
+</div>
         </div>
     </section>
 
